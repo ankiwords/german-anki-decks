@@ -4,10 +4,10 @@
 
 | Level | English definitions | Russian definitions |
 |---|---|---|
-| A1 | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-a1-core-500.apkg) | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-a1-core-500-ru.apkg) |
-| A2 | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-a2-core-500.apkg) | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-a2-core-500-ru.apkg) |
-| B1 | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-b1-core-500.apkg) | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-b1-core-500-ru.apkg) |
-| B2 | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-b2-core-500.apkg) | [Download](https://github.com/ankiwords/german-anki-decks/raw/main/german-b2-core-500-ru.apkg) |
+| A1 | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-a1-core-500.apkg) | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-a1-core-500-ru.apkg) |
+| A2 | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-a2-core-500.apkg) | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-a2-core-500-ru.apkg) |
+| B1 | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-b1-core-500.apkg) | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-b1-core-500-ru.apkg) |
+| B2 | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-b2-core-500.apkg) | [Download](https://raw.githubusercontent.com/ankiwords/german-anki-decks/main/german-b2-core-500-ru.apkg) |
 
 Double-click the downloaded file to import it into Anki. Importing a newer version keeps your review history.
 
